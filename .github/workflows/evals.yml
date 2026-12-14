@@ -1,0 +1,44 @@
+name: evals
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      ANONYMIZED_TELEMETRY: "False"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+      - name: Install
+        run: |
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -r requirements.txt
+      - name: Ingest
+        run: python rag_pipeline.py ingest
+      - name: Run evals (fails on any missed threshold or leak)
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python evals/run_evals.py
+      - name: Run notebook
+        if: always()
+        run: |
+          python -c "import nbformat, nbclient; nb = nbformat.read('experiments.ipynb', 4); nbclient.NotebookClient(nb, timeout=600).execute(); nbformat.write(nb, 'experiments.ipynb')"
+      - name: Show metrics on the run page
+        if: always()
+        run: test -f evals/results.md && cat evals/results.md >> "$GITHUB_STEP_SUMMARY" || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: eval-results
+          path: |
+            evals/results.md
+            evals/results.json
+            traces/
+            experiments.ipynb

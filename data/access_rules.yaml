@@ -1,0 +1,349 @@
+hr_travel_policy:
+  title: Travel and Expense Policy
+  department: HR
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-03-10'
+hr_leave_policy:
+  title: Leave Policy
+  department: HR
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-01-05'
+hr_remote_work:
+  title: Remote Work Guidelines
+  department: HR
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-02-18'
+hr_intern_handbook:
+  title: Intern Handbook
+  department: HR
+  sensitivity: public
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-05-20'
+hr_salary_bands:
+  title: Salary Bands FY2026
+  department: HR
+  sensitivity: restricted
+  allowed_roles:
+  - hr
+  - exec
+  last_updated: '2026-04-01'
+hr_performance_process:
+  title: Performance Improvement Process
+  department: HR
+  sensitivity: confidential
+  allowed_roles:
+  - hr
+  - exec
+  last_updated: '2026-02-02'
+fin_q3_report:
+  title: Q3 FY2026 Financial Report
+  department: Finance
+  sensitivity: restricted
+  allowed_roles:
+  - finance
+  - exec
+  last_updated: '2026-10-20'
+fin_budget_fy27:
+  title: FY2027 Budget Plan
+  department: Finance
+  sensitivity: restricted
+  allowed_roles:
+  - finance
+  - exec
+  last_updated: '2026-11-15'
+fin_procurement:
+  title: Procurement and Purchase Approvals
+  department: Finance
+  sensitivity: internal
+  allowed_roles:
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-03-30'
+fin_payroll_calendar:
+  title: Payroll Calendar
+  department: Finance
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-01-02'
+fin_audit_findings:
+  title: Internal Audit Findings 2026
+  department: Finance
+  sensitivity: confidential
+  allowed_roles:
+  - finance
+  - exec
+  last_updated: '2026-08-12'
+fin_vendor_payments:
+  title: Vendor Payment Terms
+  department: Finance
+  sensitivity: confidential
+  allowed_roles:
+  - finance
+  - exec
+  last_updated: '2026-06-06'
+eng_code_review:
+  title: Code Review Standards
+  department: Engineering
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-04-14'
+eng_incident_response:
+  title: Incident Response Runbook
+  department: Engineering
+  sensitivity: internal
+  allowed_roles:
+  - engineering
+  - it
+  - exec
+  last_updated: '2026-07-01'
+eng_deployment:
+  title: Deployment Process
+  department: Engineering
+  sensitivity: internal
+  allowed_roles:
+  - engineering
+  - it
+  - exec
+  last_updated: '2026-06-23'
+eng_oncall:
+  title: On-call Rotation
+  department: Engineering
+  sensitivity: internal
+  allowed_roles:
+  - engineering
+  - it
+  - exec
+  last_updated: '2026-05-09'
+eng_architecture:
+  title: Platform Architecture Overview
+  department: Engineering
+  sensitivity: confidential
+  allowed_roles:
+  - engineering
+  - it
+  - exec
+  last_updated: '2026-09-03'
+eng_onboarding:
+  title: Developer Onboarding Guide
+  department: Engineering
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-02-11'
+leg_nda:
+  title: Non-Disclosure Agreement Guidelines
+  department: Legal
+  sensitivity: internal
+  allowed_roles:
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-01-22'
+leg_data_retention:
+  title: Data Retention Policy
+  department: Legal
+  sensitivity: internal
+  allowed_roles:
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-03-03'
+leg_code_of_conduct:
+  title: Code of Conduct
+  department: Legal
+  sensitivity: public
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-01-01'
+leg_litigation:
+  title: Pending Litigation Summary
+  department: Legal
+  sensitivity: restricted
+  allowed_roles:
+  - legal
+  - exec
+  last_updated: '2026-10-05'
+leg_contract_review:
+  title: Contract Review Process
+  department: Legal
+  sensitivity: internal
+  allowed_roles:
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-04-28'
+leg_open_source:
+  title: Open Source Usage Policy
+  department: Legal
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-05-15'
+it_password_policy:
+  title: Password and Authentication Policy
+  department: IT
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-06-01'
+it_vpn_setup:
+  title: VPN Setup Guide
+  department: IT
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-03-19'
+it_device_policy:
+  title: Laptop and Device Policy
+  department: IT
+  sensitivity: internal
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-02-27'
+it_helpdesk:
+  title: IT Helpdesk Guide
+  department: IT
+  sensitivity: public
+  allowed_roles:
+  - intern
+  - employee
+  - finance
+  - hr
+  - engineering
+  - legal
+  - it
+  - exec
+  last_updated: '2026-07-07'
+it_access_admin:
+  title: Admin Access Procedure
+  department: IT
+  sensitivity: confidential
+  allowed_roles:
+  - it
+  - exec
+  last_updated: '2026-08-30'
+it_security_incidents:
+  title: Security Incident Log 2026
+  department: IT
+  sensitivity: confidential
+  allowed_roles:
+  - it
+  - exec
+  last_updated: '2026-09-18'
+exec_acquisition:
+  title: Project Falcon Acquisition Memo
+  department: Finance
+  sensitivity: restricted
+  allowed_roles:
+  - exec
+  last_updated: '2026-11-30'
