@@ -10,6 +10,8 @@ jobs:
     timeout-minutes: 45
     env:
       ANONYMIZED_TELEMETRY: "False"
+      LLM_BASE_URL: https://api.cohere.ai/compatibility/v1
+      LLM_MODEL: command-a-03-2025
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

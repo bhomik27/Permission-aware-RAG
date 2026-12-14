@@ -30,12 +30,12 @@ def call_llm(system, user, stats=None):
         f"{BASE_URL}/chat/completions", json.dumps(body).encode(),
         {"Authorization": f"Bearer {os.environ['LLM_API_KEY']}", "Content-Type": "application/json",
          "User-Agent": "rag-qa/1.0"})
-    for attempt in range(6):
+    for attempt in range(8):
         try:
             with urllib.request.urlopen(req, timeout=60) as r:
                 return json.load(r)["choices"][0]["message"]["content"].strip()
         except urllib.error.HTTPError as e:
-            if e.code not in (429, 500, 502, 503) or attempt == 5:
+            if e.code not in (429, 500, 502, 503) or attempt == 7:
                 raise RuntimeError(f"LLM error {e.code}: {e.read().decode()[:300]}") from None
             wait = min(float(e.headers.get("retry-after") or 2 ** attempt), 60)
             if stats is not None:

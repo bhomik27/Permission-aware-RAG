@@ -3,3 +3,5 @@ index/
 traces/
 .env
 evals/results.*
+DEMO_SCRIPT.md
+LEARNING_GUIDE.md
