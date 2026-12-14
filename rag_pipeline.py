@@ -201,7 +201,7 @@ class Index:
 
     def semantic(self, query, role, n):
         res = self.col.query(query_embeddings=self.embedder.embed([query], query=True), n_results=n,
-                             where={f"role_{role}": True})  # ACCESS FILTER, inside the query
+                             )
         return {i: 1 - d for i, d in zip(res["ids"][0], res["distances"][0])}
 
     def keyword(self, query, role, n):
